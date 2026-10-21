@@ -6,9 +6,11 @@ One section per model. Append what a run taught you. Keep schema-derived facts o
 ## recraft-ai/recraft-crisp-upscale
 
 - Single required input: `image` (path/URL, auto-coerced). No other knobs.
-- **Upscales 4×** and **always outputs `.webp`** — no format/quality/size controls.
-- Fast: ~5s per image at 256→1024. Cheap; batch-friendly.
-- Good for crisp line content; verify photoreal output for introduced "cleaning" of detail.
+- **Upscales exactly 4×** and **always outputs `.webp`** — no format/quality/size
+  controls. Confirmed: 256→1024 test, and a real 768×1024 WhatsApp photo → 3072×4096.
+- Real-photos ~10 s each, ~10 MB webp out. Cheap; batch-friendly.
+- Good for crisp line content; acceptable on interior photos, but verify for
+  over-smoothing (it "cleans" compression noise, so detail can go slightly plastic).
 
 ## black-forest-labs/flux-dev
 

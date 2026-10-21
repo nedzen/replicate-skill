@@ -25,7 +25,7 @@ rep run <owner/name> key=value …   # run + download outputs
   inputs just pass a path or URL, no uploading ceremony.
 - Outputs: URLs printed + files saved to `~/Desktop/replicate-out/<model>_<ts>/`.
   Poll-free: `run` waits and prints saved paths; use `--json` for machine output.
-- Schema cache: `~/.cache/replicate-skill/schemas.json`, 7-day TTL; delete the file to
+- Schema cache: `~/.cache/replicate/schemas.json`, 7-day TTL; delete the file to
   re-fetch (do this when a model ships a new version).
 
 ## Workflow for an unknown model
